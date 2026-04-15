@@ -1,0 +1,1 @@
+fgets(prod_name, sizeof(prod_name), stdin);
